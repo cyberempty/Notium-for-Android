@@ -1,4 +1,4 @@
-# Notium
+# Notium for Android
 
 **Your notes. Your privacy.**
 
